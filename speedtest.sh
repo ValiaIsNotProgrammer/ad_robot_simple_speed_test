@@ -17,8 +17,8 @@ usage() {
   SPEEDTEST_REQUESTS  Количество последовательных запросов (по умолчанию: 10)
 
 Пример:
-  ./speedtest.sh https://proof.ovh.net/files/10Mb.dat
-  SPEEDTEST_URL=https://proof.ovh.net/files/10Mb.dat SPEEDTEST_REQUESTS=5 ./speedtest.sh
+  ./speedtest.sh https://cachefly.cachefly.net/10mb.test
+  SPEEDTEST_URL=https://cachefly.cachefly.net/1mb.test SPEEDTEST_REQUESTS=5 ./speedtest.sh
 EOF
 }
 

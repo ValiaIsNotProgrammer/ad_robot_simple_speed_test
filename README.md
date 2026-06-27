@@ -33,13 +33,13 @@ chmod +x speedtest.sh
 ### Аргумент командной строки
 
 ```bash
-./speedtest.sh https://proof.ovh.net/files/10Mb.dat
+./speedtest.sh https://cachefly.cachefly.net/10mb.test
 ```
 
 ### Переменные окружения
 
 ```bash
-export SPEEDTEST_URL="https://proof.ovh.net/files/10Mb.dat"
+export SPEEDTEST_URL="https://cachefly.cachefly.net/10mb.test"
 export SPEEDTEST_REQUESTS=10   # необязательно, по умолчанию 10
 ./speedtest.sh
 ```
@@ -47,24 +47,24 @@ export SPEEDTEST_REQUESTS=10   # необязательно, по умолчан
 ### Комбинация
 
 ```bash
-SPEEDTEST_REQUESTS=5 ./speedtest.sh https://proof.ovh.net/files/10Mb.dat
+SPEEDTEST_REQUESTS=5 ./speedtest.sh https://cachefly.cachefly.net/1mb.test
 ```
 
 ## Пример вывода
 
 ```
-URL:      https://proof.ovh.net/files/10Mb.dat
+URL:      https://cachefly.cachefly.net/10mb.test
 Запросов: 10
 
-  #1: 1.234 с, 10.00 МБ
-  #2: 1.198 с, 10.00 МБ
+  #1: 0.892 с, 10.00 МБ
+  #2: 0.901 с, 10.00 МБ
   ...
-  #10: 1.210 с, 10.00 МБ
+  #10: 0.895 с, 10.00 МБ
 
-Среднее время запроса:  1.215 с
+Среднее время запроса:  0.896 с
 Объём данных (всего):   100.00 МБ
 Объём данных (средний): 10.00 МБ
-Скорость:               8.23 МБ/с
+Скорость:               11.16 МБ/с
 ```
 
 ## Параметры
@@ -76,8 +76,9 @@ URL:      https://proof.ovh.net/files/10Mb.dat
 
 ## Рекомендуемые URL для теста
 
-- https://proof.ovh.net/files/10Mb.dat — файл 10 МБ
-- https://proof.ovh.net/files/100Mb.dat — файл 100 МБ
+- https://cachefly.cachefly.net/1mb.test — файл 1 МБ (быстрый тест)
+- https://cachefly.cachefly.net/10mb.test — файл 10 МБ
+- https://cachefly.cachefly.net/100mb.test — файл 100 МБ
 
 Можно использовать любой URL с большим статическим файлом или изображением.
 
